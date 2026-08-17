@@ -1,5 +1,7 @@
 # Pi DeepSeek Routing Suite
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 A Pi-native TypeScript extension that ports the executable DeepSeek V4 Flash
 routing and mode-boost behavior studied in `yjh051108/dsh-routing-suite` and
 `yjh051108/dsh-mode-boost`.
@@ -45,10 +47,10 @@ Load a clone directly while developing:
 pi -e ./src/index.ts
 ```
 
-After publishing a Git repository:
+Install directly from this GitHub repository:
 
 ```bash
-pi install git:github.com/OWNER/REPOSITORY
+pi install git:github.com/delightedMaster/deepseek-routing-suite-pi
 ```
 
 After an npm release:
@@ -144,7 +146,8 @@ change the tool-schema prefix and is therefore disabled by default.
 Pi extensions execute with the user's local process permissions. This extension:
 
 - reads only the trusted project's optional `.pi/dsh-routing.json`;
-- stores routing snapshots in the current Pi session;
+- stores sanitized routing snapshots in the current Pi session without the
+  transient active-tool list;
 - does not upload files, add telemetry, collect credentials, or write activity
   logs;
 - does not make independent network requests;
@@ -199,6 +202,12 @@ interpreting results.
   improvement.
 
 ## Attribution
+
+Thanks to [yjh051108/dsh-routing-suite](https://github.com/yjh051108/dsh-routing-suite)
+and its related projects for the original design and implementation basis,
+especially
+[yjh051108/dsh-router-standard](https://github.com/yjh051108/dsh-router-standard)
+and [yjh051108/dsh-mode-boost](https://github.com/yjh051108/dsh-mode-boost).
 
 The upstream projects are MIT licensed. Prompt text and observed behavior are
 used under that license, with attribution in `NOTICE`. This implementation is

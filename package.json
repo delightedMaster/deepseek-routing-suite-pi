@@ -4,6 +4,14 @@
   "description": "Source-informed DeepSeek V4 Flash routing and mode-boost extension for Pi",
   "type": "module",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/delightedMaster/deepseek-routing-suite-pi.git"
+  },
+  "homepage": "https://github.com/delightedMaster/deepseek-routing-suite-pi#readme",
+  "bugs": {
+    "url": "https://github.com/delightedMaster/deepseek-routing-suite-pi/issues"
+  },
   "keywords": [
     "pi-package",
     "pi-extension",
@@ -13,6 +21,7 @@
   "files": [
     "src",
     "README.md",
+    "README.zh-CN.md",
     "LICENSE",
     "NOTICE",
     "CHANGELOG.md",

@@ -9,15 +9,11 @@ import { debugNotify } from "./debug.js";
 import { isEnabled, matchFlashModel } from "./model-detect.js";
 import { appendPersona, guideFor } from "./prompts.js";
 import { classifyTask, isChatTask } from "./router.js";
-import { initialState, restoreState, STATE_ENTRY, summarizeState } from "./state.js";
+import { initialState, restoreState, snapshotState, STATE_ENTRY, summarizeState } from "./state.js";
 import { narrowTools, promoteTools } from "./tool-exposure.js";
 import type { ActivationMode, DshConfig, InjectionRecord, SessionState } from "./types.js";
 
 const GUIDE_MESSAGE = "dsh-routing-guide";
-
-function copyState(state: SessionState): SessionState {
-  return structuredClone(state);
-}
 
 function formatStatus(state: SessionState, config: DshConfig): string {
   const status = summarizeState(state);
@@ -42,7 +38,7 @@ export default function deepseekRoutingSuite(pi: ExtensionAPI): void {
   let state = initialState(config.mode, config.debug);
 
   const persist = (): void => {
-    pi.appendEntry(STATE_ENTRY, copyState(state));
+    pi.appendEntry(STATE_ENTRY, snapshotState(state));
   };
 
   const restoreTools = (): void => {

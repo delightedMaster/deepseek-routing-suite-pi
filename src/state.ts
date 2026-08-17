@@ -18,6 +18,13 @@ export function initialState(mode: ActivationMode = "auto", debug = false): Sess
   };
 }
 
+export function snapshotState(state: SessionState): SessionState {
+  const snapshot = structuredClone(state);
+  // Tool names belong to the live runtime and are not needed for resume.
+  snapshot.originalTools = undefined;
+  return snapshot;
+}
+
 function validState(value: unknown): value is SessionState {
   if (!value || typeof value !== "object") return false;
   const state = value as Partial<SessionState>;
