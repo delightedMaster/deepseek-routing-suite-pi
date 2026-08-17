@@ -1,6 +1,7 @@
 node_modules/
 dist/
 coverage/
+eval/results/
 *.tgz
 
 # Local upstream snapshots used for clean-room research are not distributed.

@@ -1,0 +1,15 @@
+{
+  "mode": "auto",
+  "strategy": "flash-routing",
+  "modelPatterns": [
+    "deepseek-v4-flash",
+    "deepseek-flash",
+    "my-relay/deepseek-v4-flash"
+  ],
+  "debug": false,
+  "experimental": {
+    "providerPayloadRewrite": false,
+    "dynamicToolExposure": false,
+    "aggressiveReinforcement": false
+  }
+}

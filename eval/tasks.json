@@ -1,0 +1,37 @@
+[
+  {
+    "id": "bug-hunting",
+    "category": "Bug hunting",
+    "fixture": "bug-hunting",
+    "prompt": "Review this small repository, find and fix all real bugs, avoid speculative changes, and run the tests.",
+    "verify": ["node", "--test"]
+  },
+  {
+    "id": "feature",
+    "category": "Feature implementation",
+    "fixture": "feature",
+    "prompt": "Implement JSON persistence for the task store. Add save(path) and load(path) methods, preserve existing behavior, handle an absent file as an empty store, and run the tests.",
+    "verify": ["node", "--test"]
+  },
+  {
+    "id": "refactor",
+    "category": "Refactor",
+    "fixture": "refactor",
+    "prompt": "Refactor the duplicated invoice calculations into a clear shared implementation without changing public behavior. Run the tests.",
+    "verify": ["node", "--test"]
+  },
+  {
+    "id": "ambiguous",
+    "category": "Ambiguous task",
+    "fixture": "ambiguous",
+    "prompt": "Make the slug handling production-ready while keeping the API small. Inspect the project, choose sensible behavior, implement it, and verify it.",
+    "verify": ["node", "--test"]
+  },
+  {
+    "id": "long-loop",
+    "category": "Long agent loop",
+    "fixture": "long-loop",
+    "prompt": "Finish the incomplete CSV reporting pipeline end to end. Preserve quoted fields, normalize records, aggregate by team, write deterministic JSON output, update only what is needed, and run the tests.",
+    "verify": ["node", "--test"]
+  }
+]
