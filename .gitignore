@@ -1,0 +1,7 @@
+node_modules/
+dist/
+coverage/
+*.tgz
+
+# Local upstream snapshots used for clean-room research are not distributed.
+research/

@@ -1,0 +1,11 @@
+This project is an independent Pi port informed by these MIT-licensed projects:
+
+- yjh051108/dsh-routing-suite
+- yjh051108/dsh-router-standard (Copyright (c) 2026 yjh051108)
+- yjh051108/dsh-mode-boost (Copyright (c) 2026 yjh051108)
+- xiaobright/dsh-anchored-standard, as credited by dsh-router-standard
+- DeepSeek Harness Standard preset, as credited by dsh-router-standard
+
+Behavior was studied from upstream. The Pi implementation is independently
+structured for Pi's Extension API. DeepSeek is a trademark of its owner. This
+community project is not endorsed by DeepSeek or the upstream authors.
